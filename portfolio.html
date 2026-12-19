@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ashokkumar M – Product Support Specialist</title>
+<meta name="description" content="AWS Cloud Practitioner certified Product Support Specialist with hands-on AWS skills. Builds and deploys Spring Boot apps on AWS with Route 53, Load Balancer, Auto Scaling, EC2 and RDS.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ashokkumar M – Product Support Specialist">
+<meta property="og:description" content="AWS, EC2, load balancing and Spring Boot. See the projects and architecture.">
+<meta name="theme-color" content="#f2f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1820" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b6e8a'/%3E%3Ctext x='16' y='22' font-size='15' font-weight='700' text-anchor='middle' fill='white' font-family='Arial,sans-serif'%3EAM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2f5f7;--surface:#fff;--ink:#14202b;--muted:#53626f;--line:#d5dde3;--accent:#0b6e8a;--ok:#1b7f55;--okbg:#dff3e9;
+--head:"Bricolage Grotesque","Segoe UI",Helvetica,Arial,sans-serif;--body:"IBM Plex Sans","Segoe UI",Helvetica,Arial,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1820;--surface:#16222d;--ink:#e8eef2;--muted:#9fb0bd;--line:#2a3a47;--accent:#5cc3e0;--ok:#6fdba5;--okbg:#17382b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1820;--surface:#16222d;--ink:#e8eef2;--muted:#9fb0bd;--line:#2a3a47;--accent:#5cc3e0;--ok:#6fdba5;--okbg:#17382b;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--body)}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:0;z-index:10;background:var(--ink);color:var(--bg);padding:.6rem 1rem;border-radius:0 0 6px 0;text-decoration:none;font-weight:500}
+.skip:focus{left:0}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0;gap:1rem;flex-wrap:wrap}
+.logo{font:700 1.15rem var(--head);text-decoration:none;color:var(--ink)}
+nav a{margin-left:1.25rem;text-decoration:none;color:var(--muted);font-weight:500}
+nav a:hover{color:var(--accent)}
+h1,h2,h3{font-family:var(--head);line-height:1.15;margin:0}
+h1{font-size:clamp(2.4rem,7vw,4.2rem);font-weight:700;letter-spacing:-.02em;overflow-wrap:break-word}
+h2{font-size:1.9rem;margin-bottom:1.5rem}
+h3{font-size:1.2rem;font-weight:700}
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+.hero{display:grid;gap:2.5rem;grid-template-columns:1.2fr 1fr;align-items:center;padding:3rem 0 4rem}
+.hero>*{min-width:0}
+.hero p.lead{font-size:1.2rem;color:var(--muted);max-width:34rem;margin:1.25rem 0 1.75rem}
+.btn{display:inline-block;padding:.7rem 1.25rem;border-radius:6px;font-weight:500;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);margin:0 .5rem .5rem 0}
+.btn.primary{background:var(--ink);color:var(--bg)}
+.ticket{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:1.25rem 1.4rem;font-size:.98rem}
+.ticket dl{margin:0;display:grid;grid-template-columns:7.5rem 1fr;gap:.55rem 1rem}
+.ticket dt{color:var(--muted)}
+.ticket dd{margin:0;font-weight:500;overflow-wrap:anywhere}
+.ticket .tag{display:inline-block;background:var(--okbg);color:var(--ok);padding:.1rem .6rem;border-radius:99px;font-weight:500}
+.ticket .head{display:flex;justify-content:space-between;gap:.75rem;border-bottom:1px solid var(--line);padding-bottom:.75rem;margin-bottom:1rem;font-weight:500}
+.skills{display:grid;gap:1.25rem 2.5rem;grid-template-columns:1fr 1fr}
+.skills div{border-left:3px solid var(--accent);padding-left:1rem}
+.skills h3{font-size:1rem;margin-bottom:.25rem}
+.skills p{margin:0;color:var(--muted)}
+.job{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:1.5rem}
+.job .meta{color:var(--muted);margin:.25rem 0 1rem}
+ul{padding-left:1.2rem;margin:0}
+li{margin-bottom:.5rem}
+ul li:last-child{margin-bottom:0}
+.proj{margin-bottom:2.5rem}
+.proj:last-child{margin-bottom:0}
+.proj .stack{color:var(--muted);font-size:.95rem;margin:.35rem 0 1rem}
+.proj .focus{margin:.4rem 0 0;font-weight:500}
+.proj .flow{color:var(--muted);font-size:.95rem;margin:0 0 1.25rem}
+.proj .links{margin:1rem 0 0}
+/* architecture diagram: a real ordered list, row on desktop, column on mobile */
+.arch{list-style:none;display:flex;align-items:stretch;gap:1.6rem;margin:1.25rem 0 1rem;padding:0}
+.arch li{position:relative;flex:1 1 0;min-width:0;margin:0;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:.6rem .7rem;text-align:center;font-size:.9rem;font-weight:500;overflow-wrap:anywhere}
+.arch li small{display:block;color:var(--muted);font-weight:400}
+.arch li.hl{border:2px solid var(--accent)}
+.arch li:not(:last-child)::after{content:"\203A";content:"\203A" / "";position:absolute;right:-1.1rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:1.3rem;line-height:1}
+.cols{display:grid;gap:2rem;grid-template-columns:1fr 1fr}
+footer{padding:2.5rem 0 3rem;border-top:1px solid var(--line);color:var(--muted)}
+.contact a{font-size:1.4rem;font-family:var(--head);font-weight:700;overflow-wrap:anywhere}
+@media (max-width:760px){
+  .hero,.skills,.cols{grid-template-columns:1fr}
+  nav a{margin:0 1rem 0 0}
+  .arch{flex-direction:column;gap:1.5rem}
+  .arch li:not(:last-child)::after{right:auto;left:50%;top:auto;bottom:-1.25rem;transform:translateX(-50%) rotate(90deg)}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.skip,nav,.btn{display:none}body{background:#fff;color:#000}section{break-inside:avoid}a{color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap" id="top">
+<header class="top">
+  <a class="logo" href="#top">Ashokkumar M</a>
+  <nav aria-label="Main"><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main id="main">
+<div class="hero">
+  <div>
+    <h1>Hi, I'm Ashokkumar, a Product Support Specialist.</h1>
+    <p class="lead">AWS Cloud Practitioner certified Product Support Specialist with 1.5+ years supporting production applications: incident handling, log analysis and SQL troubleshooting. I build and deploy my own Spring Boot apps on AWS.</p>
+    <a class="btn primary" href="#contact">Get in touch</a><a class="btn" href="#projects">See my AWS projects</a>
+  </div>
+  <aside class="ticket" aria-label="Current status">
+    <div class="head"><span>Profile</span><span class="tag">Open to cloud roles</span></div>
+    <dl>
+      <dt>Now</dt><dd>Product Support Specialist, IQVIA</dd>
+      <dt>Hands-on</dt><dd>AWS, NGINX, SQL, Java, Spring Boot</dd>
+      <dt>Certified</dt><dd>AWS Cloud Practitioner Essentials</dd>
+      <dt>Location</dt><dd>Madurai, Tamil Nadu</dd>
+      <dt>Strengths</dt><dd>Problem solving, client communication</dd>
+    </dl>
+  </aside>
+</div>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div><h3>Cloud (AWS)</h3><p>EC2, VPC, Subnets, Security Groups, AMI, Launch Templates, Auto Scaling, Elastic Load Balancing, Route 53, RDS (PostgreSQL). Also familiar with IAM, S3 and CloudWatch.</p></div>
+    <div><h3>DevOps and deployment</h3><p>NGINX (reverse proxy), load balancing with round robin routing, manual server setup and deployment on EC2, Apache Tomcat, Git and GitHub.</p></div>
+    <div><h3>Support and troubleshooting</h3><p>Application support, incident and ticket management, root cause analysis, SLA management, escalation handling.</p></div>
+    <div><h3>OS, networking and monitoring</h3><p>Linux, Windows, TCP/IP, DNS, HTTP/HTTPS, log analysis, server and storage monitoring.</p></div>
+    <div><h3>Backend and databases</h3><p>Java, Spring Boot, Spring Security, Spring Data JPA, REST APIs, SQL, PostgreSQL, Amazon RDS, MySQL, MongoDB.</p></div>
+    <div><h3>Programming and tools</h3><p>C, Bash, Python, HTML, CSS, JavaScript, Maven, Jira, Postman, VS Code.</p></div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <article class="job">
+    <h3>Product Support Specialist</h3>
+    <p class="meta">IQVIA, Chennai. May 2025 to present (joined as Product Support Analyst)</p>
+    <ul>
+      <li>Provide production support for customer-facing applications, resolving incidents within SLA commitments.</li>
+      <li>Analyze application and system logs to find root causes.</li>
+      <li>Monitor server health, resource utilization and storage usage to keep services available.</li>
+      <li>Run SQL-based data validation and investigate long-running queries, raising them to the right teams for optimization.</li>
+      <li>Work with Development, QA, DevOps and Database teams on triage, escalation and resolution.</li>
+      <li>Test and verify bug fixes before they go to production.</li>
+      <li>Keep stakeholders updated on ticket status, and maintain documentation, FAQs and troubleshooting guides.</li>
+    </ul>
+  </article>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <article class="proj" id="atomic">
+    <h3>Atomic Tracker: Spring Boot app on AWS</h3>
+    <p class="focus">Focus: AWS architecture, from DNS to a managed database.</p>
+    <p class="stack">Route 53, Load Balancer, Auto Scaling, EC2, RDS (PostgreSQL), NGINX, Security Groups. App: Java 21, Spring Boot, Spring Security, Spring Data JPA</p>
+    <ol class="arch" aria-label="Architecture, in order: Route 53, Load Balancer, Auto Scaling Group of EC2 instances running NGINX and Spring Boot, Amazon RDS PostgreSQL">
+      <li>Route 53<small>DNS</small></li>
+      <li>Load Balancer<small>spreads traffic</small></li>
+      <li class="hl">Auto Scaling Group<small>EC2: NGINX + Spring Boot</small></li>
+      <li>Amazon RDS<small>PostgreSQL</small></li>
+    </ol>
+    <p class="flow">Request flow: Route 53 resolves the domain to the load balancer, which sends each request to an EC2 instance in the Auto Scaling Group. NGINX on the instance proxies it to Spring Boot, and the app reads and writes PostgreSQL on RDS.</p>
+    <ul>
+      <li>Designed and deployed the application on AWS with Route 53 for DNS, a Load Balancer, an Auto Scaling Group of EC2 instances, and Amazon RDS for the database.</li>
+      <li>Used Auto Scaling behind the Load Balancer for availability, and RDS PostgreSQL to keep the database separate from the application servers.</li>
+      <li>Configured security groups for RDS access and troubleshot connectivity and NGINX proxy routing.</li>
+      <li>Built the application with Spring Boot, Spring Data JPA and Spring Security. It covers habits, goals, health, to-dos and a diary.</li>
+    </ul>
+    <p class="links"><a href="https://github.com/ashokkumar31m/AtomicTracker_V1" rel="noopener">View the source on GitHub</a></p>
+  </article>
+
+  <article class="proj" id="notetracker">
+    <h3>Note Tracker: load-balanced deployment</h3>
+    <p class="focus">Focus: DevOps, setting up servers, routing traffic and deploying by hand.</p>
+    <p class="stack">Spring Boot, MongoDB, NGINX, EC2, Application Load Balancer, Target Group, Security Groups</p>
+    <ol class="arch" aria-label="Architecture, in order: Client, Application Load Balancer with round robin routing, two EC2 app servers running NGINX and Spring Boot, MongoDB on its own EC2 instance">
+      <li>Client</li>
+      <li>Load Balancer<small>round robin</small></li>
+      <li class="hl">2 EC2 app servers<small>NGINX reverse proxy + Spring Boot</small></li>
+      <li>MongoDB<small>own EC2, app servers only</small></li>
+    </ol>
+    <p class="flow">Request flow: the load balancer sends each request to one of the two app servers in round robin order. NGINX on that server proxies it to Spring Boot, which stores notes in MongoDB on a separate EC2 instance.</p>
+    <ul>
+      <li>Built a multi-user note app with Spring Boot: users register, log in, and save, edit or append their own notes. Passwords are stored hashed.</li>
+      <li>Deployed it on AWS by hand: two EC2 app servers, plus a separate EC2 instance running MongoDB that I installed manually.</li>
+      <li>Created a target group and an Application Load Balancer that distributes requests across both app servers using round robin routing.</li>
+      <li>Configured NGINX as a reverse proxy that forwards port 80 traffic to the Spring Boot application.</li>
+      <li>Set up security groups so HTTP reaches the app servers and MongoDB (port 27017) accepts connections only from them.</li>
+    </ul>
+    <p class="links"><a href="https://github.com/ashokkumar31m/notepad-app" rel="noopener">View the source on GitHub</a></p>
+  </article>
+
+  <article class="proj" id="loan">
+    <h3>Loan Eligibility Prediction System</h3>
+    <p class="stack">Academic project. Java, Weka, Servlet, Apache Tomcat</p>
+    <ul>
+      <li>Built a machine learning system that predicts loan eligibility from historical banking data.</li>
+      <li>Used K-Means clustering for customer segmentation and Random Tree for eligibility prediction.</li>
+      <li>Delivered it as a Java Servlet web app on Apache Tomcat, with Excel-based processing for large applicant datasets.</li>
+    </ul>
+  </article>
+</section>
+
+<section id="education">
+  <div class="cols">
+    <div><h2>Education</h2><h3>B.E. Electronics and Communication Engineering</h3><p>Anna University Regional Campus Madurai<br>2020 to 2024</p></div>
+    <div><h2>Certification</h2><h3>AWS Cloud Practitioner Essentials</h3><p>Amazon Web Services</p></div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <p>Want to talk? Send me a note.</p>
+  <p><a href="mailto:ashokkumar31m@gmail.com">ashokkumar31m@gmail.com</a></p>
+  <p>Phone: <a href="tel:+919384533153">+91 93845 33153</a></p>
+</section>
+</main>
+<footer>© 2026 Ashokkumar M</footer>
+</div>
+</body>
+</html>
